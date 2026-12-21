@@ -1,2 +1,4 @@
-lesson_06/cookies_local.json
+.env
 __pycache__/
+*.pyc
+lesson_06/cookies_local.json
