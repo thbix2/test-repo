@@ -1,6 +1,7 @@
-﻿__pycache__/
+__pycache__/
 .env
 *.pyc
 .pytest_cache/
 allure-results/
 allure-report/
+lesson_06/cookies_local.json
